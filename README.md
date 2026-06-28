@@ -87,6 +87,10 @@ Created an interactive dashboard featuring:
 - Use customer segmentation to improve marketing and retention strategies.
 
 ---
+## Dashboard Preview
+
+![Customer Shopping Behavior Dashboard](dashboard.png)
+---
 
 ## 👤 Author
 
